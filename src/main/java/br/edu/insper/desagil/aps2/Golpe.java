@@ -13,11 +13,11 @@ public class Golpe {
         return id;
     }
 
-    public String getDesc() {
+    public String getDescricao() {
         return desc;
     }
 
-    public void setDesc(String desc) {
+    public void setDescricao(String desc) {
         this.desc = desc;
     }
 }
